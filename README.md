@@ -26,14 +26,13 @@ The model utilizes a sequential CNN architecture with the following layers:
 
 ## 📸 Prediction Demo
 
-*(Masbro bisa taruh screenshot hasil prediksi di sini, misal: Gambar Daun -> Label: Monocot 99%)*
 
 | Input Image | Prediction | Confidence |
 | :---: | :---: | :---: |
 | <img width="219" height="179" alt="image" src="https://github.com/user-attachments/assets/7aa5ccaa-b1bd-4530-968d-65bc9f26280e" />
- | **Monocot** | 99.49% |
+ | **Monocot** | 99.49% | Monocotil
 | <img width="163" height="128" alt="image" src="https://github.com/user-attachments/assets/a0245931-84ed-4ed3-8eee-08443312c18f" />
- | **Dicot** | 99.54% |
+ | **Dicot** | 99.54% | Dicotil
 
 ## 🛠️ Tech Stack
 
