@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME_MASBRO/Plant-Classification-CNN/blob/main/Plant_Classification_CNN.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farhanputrabungamayang/Plant-Classification-CNN/blob/main/Plant_Classification_CNN.ipynb)
 
 # 🌿 Plant Classification using CNN
 
@@ -30,8 +30,10 @@ The model utilizes a sequential CNN architecture with the following layers:
 
 | Input Image | Prediction | Confidence |
 | :---: | :---: | :---: |
-| <img src="path/to/sample1.jpg" width="200"> | **Monocot** | 99.2% |
-| <img src="path/to/sample2.jpg" width="200"> | **Dicot** | 98.5% |
+| <img width="219" height="179" alt="image" src="https://github.com/user-attachments/assets/7aa5ccaa-b1bd-4530-968d-65bc9f26280e" />
+ | **Monocot** | 99.49% |
+| <img width="163" height="128" alt="image" src="https://github.com/user-attachments/assets/a0245931-84ed-4ed3-8eee-08443312c18f" />
+ | **Dicot** | 99.54% |
 
 ## 🛠️ Tech Stack
 
@@ -55,8 +57,8 @@ The model utilizes a sequential CNN architecture with the following layers:
 ## 📂 Dataset
 
 Due to size limitations, the dataset is not included in this repo. You can download it here:
-* [Link to Google Drive / Kaggle Dataset]
+* [https://drive.google.com/drive/folders/1fo94knQusj_PjChlk_VUDMdmOs9m7ph4?usp=sharing]
 
 ---
-**Author:** Farhan Putra
+**Author:** Farhan Putra 
 **Degree:** Bachelor of Information Systems, Gunadarma University.
